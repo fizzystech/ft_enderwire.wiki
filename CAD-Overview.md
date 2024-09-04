@@ -1,6 +1,6 @@
 In order to make this a complete project the CAD file was re-arranged from the ground up. The new update allows for each section of the build to be viewed by hiding all of the main sections except the portion you are working on. We have also grouped the fasteners to make them easily turned on and off via your CAD software.
 
-NOTE: You will need to turn off one of the options to view the CAD in the configuration of your choice. The key areas where this applies are for the Cable Chains / Umbilical, Stealthburner / Knomi Stealthburner, Mini 12864 / TFT50 screen.
+NOTE: Look out for folders that have a suffix a or b. You will need to turn off one of the options to view the CAD in the configuration of your choice. The key areas where this applies are for the Cable Chains / Umbilical, Stealthburner / Knomi Stealthburner, Mini 12864 / TFT50 screen.
 
 We will use Autodesk Fusion 360 as the software to demo the features of the FT Enderwire CAD model. If you have not already download and install [Autodesk Fusion 360](https://www.autodesk.com/sg/products/fusion-360/overview). Download the latest .f3d CAD file from the [CAD folder](https://github.com/fizzystech/ft_enderwire/tree/main/CAD) and open it. Expand the FT Enderwire section in the navigation panel on the left.
 
