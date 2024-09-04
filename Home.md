@@ -17,3 +17,9 @@ Hope you like the upgrades and changes made to the Enderwire. The key highlights
       c. updated LED mounts that allow for longer LED strips
       d. updated LED mount that support COB LED's
   6. additional XZ mount brackets to secure the stepper motors
+
+
+## Hardware used
+Since FT Enderwire has been opened up for upgraded parts the hardware used for my own build varies of that from a standard conversion. Below is a list of all the hardware used: -
+
+1. 
