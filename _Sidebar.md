@@ -4,3 +4,4 @@
 
 &#9661; **Preparing to build**
 * [Hardware used](https://github.com/fizzystech/ft_enderwire/wiki/HARDWARE)
+* [Electronics used](https://github.com/fizzystech/ft_enderwire/wiki/Electronics-used)
