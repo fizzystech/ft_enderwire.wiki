@@ -14,3 +14,11 @@
   - [Hardware used](https://github.com/fizzystech/ft_enderwire/wiki/Hardware-used)
   - [Electronics used](https://github.com/fizzystech/ft_enderwire/wiki/Electronics-used)
 </details>
+
+<details open>
+<summary>Building FT Enderwire</summary>
+</br>
+
+  - [1. Ender 3 Frame](https://github.com/fizzystech/ft_enderwire/wiki/1.-Ender-3-Frame)
+
+</details>
