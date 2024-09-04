@@ -17,7 +17,7 @@ Hope you like the upgrades and changes made to the Enderwire. The key highlights
       a. removes the need for VHB tape <br>
       b. rear panel door to make servicing a breeze <br>
       c. updated LED mounts that allow for longer LED strips <br>
-      d. updated LED mount that support COB LED's <br>
+      d. optional LED mount that support COB LED's <br>
   6. additional XZ mount brackets to secure the stepper motors
 
 
