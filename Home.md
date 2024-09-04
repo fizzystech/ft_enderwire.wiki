@@ -1,6 +1,8 @@
 # Welcome to the FT Enderwire wiki!
 
 
+This Wiki is intended to help users from all backgrounds understand and build Fizzy's reimagined Enderwire which we call FT Enderwire. The documentation will touch on all aspects of the build from hardware required, the all new CAD model and how to use it all the way to installing and configuring the electronics.
+
 Hope you like the upgrades and changes made to the Enderwire. The key highlights of FT Enderwire are as follows:-
   1. updated Stealthburner options <br>
       a. Stealthburner Knomi face <br>
