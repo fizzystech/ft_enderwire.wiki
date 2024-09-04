@@ -11,5 +11,9 @@ Hope you like the upgrades and changes made to the Enderwire. The key highlights
   2. updated umbilical wiring for both the Y chain and XZ chain
   3. integrated [Nevermore Micro V4](https://github.com/nevermore3d/Nevermore_Micro)
   4. support for Raspberry Pi Camera
-  5. redesigned enclosure that removes the need for VHB tape
+  5. redesigned enclosure
+      a. removes the need for VHB tape
+      b. rear panel door to make servicing a breeze
+      c. updated LED mounts that allow for longer LED strips
+      d. updated LED mount that support COB LED's
   6. additional XZ mount brackets to secure the stepper motors
