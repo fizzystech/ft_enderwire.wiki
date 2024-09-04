@@ -14,4 +14,4 @@ Next turn off all the sections labeled 2-11 so that only the frame is visible. T
 You can further expand section 1 - Ender 3 Frame and turn off each part to inspect actual joints and screws as shown below. Take note that each sections has its own "fasteners" folder so you can zoom in and check what size screw is required.
 ![Close up of frame joints and screws](https://github.com/fizzystech/ft_enderwire/blob/main/images/Fusion360%20Pic3.jpg)
 
-Repeat these steps turning on parts you want to inspect and turn off those that are not required at the part you are building.
+Repeat these steps turning on parts you want to inspect and turn off those that are not required at the part you are building. The structure of the CAD allows each major part to be grouped so working a section at a time in the order that its listed in CAD is advisable as a suggested order to build your printer.
