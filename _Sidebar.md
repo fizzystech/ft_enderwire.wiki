@@ -6,7 +6,7 @@
   - [CAD Overview](https://github.com/fizzystech/ft_enderwire/wiki/CAD-Overview)
 
 </details>
-  </br>
+
 <details open>
 <summary>Preparing to build</summary>
 </br>
