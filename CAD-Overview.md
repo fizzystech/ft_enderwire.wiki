@@ -1,1 +1,3 @@
 In order to make this a complete project the CAD file was re-arranged from the ground up. The new update allows for each section of the build to be viewed by hiding all of the main sections except the portion you are working on. We have also grouped the fasteners to make them easily turned on and off via your CAD software.
+
+NOTE: You will need to turn off one of the options to view the CAD in the configuration of your choice. The key areas where this applies are for the Cable Chains / Umbilical, Stealthburner / Knomi Stealthburner, Mini 12864 / TFT50 screen.
