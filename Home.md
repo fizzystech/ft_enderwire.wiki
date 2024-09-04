@@ -1,5 +1,9 @@
-# Welcome to the FT Enderwire wiki!
+# Welcome to the FT Enderwire wiki! 
 
+
+<p align="center"><img src=
+"https://github.com/fizzystech/ft_enderwire/blob/main/images/FT%20Logo%201.png"
+></center>
 
 This Wiki is intended to help users from all backgrounds understand and build Fizzy's reimagined Enderwire which we call FT Enderwire. The documentation will touch on all aspects of the build from hardware required, the all new CAD model and how to use it all the way to installing and configuring the electronics.
 
