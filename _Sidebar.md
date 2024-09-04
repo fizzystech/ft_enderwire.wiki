@@ -1,4 +1,4 @@
-<details>
+<details open>
 <summary>Introduction</summary>
   </br>
 
@@ -6,7 +6,7 @@
   - [CAD Overview](https://github.com/fizzystech/ft_enderwire/wiki/CAD-Overview)
 </details>
 
-<details>
+<details open>
 <summary>Preparing to build</summary>
 </br>
 
