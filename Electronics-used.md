@@ -12,3 +12,4 @@ Although FT Enderwire can be built using many different combinations of electron
     a. 3 x NeoPixel RGBW Mini Button PCB <br>
     b. 50x50x15 Centrifugal Fan <br>
     c. 40x40x10 Axial Fan
+10. Galileo 2 Extruder Kit
