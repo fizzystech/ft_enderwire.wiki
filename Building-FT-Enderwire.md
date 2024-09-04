@@ -1,0 +1,1 @@
+At this stage you should have all the pre-requisites required to start the build which would be a Creality Ender 3 V2 or Pro. The Ender 3 V1 is not supported as the Y extrusion that holds the bed uses a 2040 extrusion instead of a 4040 extrusion.
