@@ -2,7 +2,14 @@
 
 ## INTRODUCTION
 Hope you like the upgrades and changes made to the Enderwire. The key highlights of FT Enderwire are as follows:-
-1. updated Stealthburner options
-    a. Stealthburner Knomi face
-    b. Galileo 2 Extuder
-    c. additional 2 x micro switches built into the extruder to enable filament sensor and compatibility with ERCF.
+  1. updated Stealthburner options <br>
+      a. Stealthburner Knomi face <br>
+      b. [Galileo 2](https://github.com/JaredC01/Galileo2) extuder <br>
+      c. additional 2 x micro switches built into the extruder to enable filament sensor and compatibility with ERCF <br>
+      d. support for [Cartographer](https://cartographer3d.com/) probe <br>
+      e. filament cutter by [Filametrix](https://github.com/sorted01/Filametrix)
+  2. updated umbilical wiring for both the Y chain and XZ chain
+  3. integrated [Nevermore Micro V4](https://github.com/nevermore3d/Nevermore_Micro)
+  4. support for Raspberry Pi Camera
+  5. redesigned enclosure that removes the need for VHB tape
+  6. additional XZ mount brackets to secure the stepper motors
