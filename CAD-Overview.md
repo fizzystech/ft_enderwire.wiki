@@ -1,0 +1,1 @@
+In order to make this a complete project the CAD file was re-arranged from the ground up. The new update allows for each section of the build to be viewed by hiding all of the main sections except the portion you are working on. We have also grouped the fasteners to make them easily turned on and off via your CAD software.
