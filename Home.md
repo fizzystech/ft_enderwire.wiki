@@ -23,6 +23,7 @@ Hope you like the upgrades and changes made to the Enderwire. The key highlights
       b. rear panel door to make servicing a breeze <br>
       c. updated LED mounts that allow for longer LED strips <br>
       d. optional LED mount that support COB LED's <br>
+      e. designed the bottom panel to be removed while the feet remain attached <br>
   6. additional XZ mount brackets to secure the stepper motors
 
 
