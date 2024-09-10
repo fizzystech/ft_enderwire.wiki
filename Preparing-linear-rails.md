@@ -1,1 +1,0 @@
-With the many sources of linear rails these days it can be difficult to ensure that they are correctly cleaned and lubricated. Because of this we do recommend that you clean and lubricate the linear rails and guide blocks.
