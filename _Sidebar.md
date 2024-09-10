@@ -20,5 +20,6 @@
 </br>
 
   - [1. Ender 3 Frame](https://github.com/fizzystech/ft_enderwire/wiki/1.-Ender-3-Frame)
+  - [2. Y Axis Assembly](https://github.com/fizzystech/ft_enderwire/wiki/2.-Y-Axis-Assembly)
 
 </details>
