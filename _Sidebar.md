@@ -21,5 +21,6 @@
 
   - [1. FT Enderwire Frame](https://github.com/fizzystech/ft_enderwire/wiki/1.-FT-Enderwire-Frame)
   - [2. Y Axis Assembly](https://github.com/fizzystech/ft_enderwire/wiki/2.-Y-Axis-Assembly)
+  - [3. Frame Extensions & Feet Assembly](https://github.com/fizzystech/ft_enderwire/wiki/3.--Frame-Extensions-&-Feet-Assembly)
 
 </details>
