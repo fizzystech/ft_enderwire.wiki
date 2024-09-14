@@ -24,6 +24,6 @@
   - [3. Frame Extensions & Feet Assembly](https://github.com/fizzystech/ft_enderwire/wiki/3.--Frame-Extensions-&-Feet-Assembly)
   - [4. FT EMS for FT Enderwire](https://github.com/fizzystech/ft_enderwire/wiki/4.-FT-EMS-for-FT-Enderwire)
   - [5. Front Grill](https://github.com/fizzystech/ft_enderwire/wiki/5.-Front-Grill)
-
+  - [6. Rear Grill](https://github.com/fizzystech/ft_enderwire/wiki/5.-Rear-Grill)
 
 </details>
