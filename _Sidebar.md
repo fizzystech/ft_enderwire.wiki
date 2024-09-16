@@ -25,5 +25,5 @@
   - [4. FT EMS for FT Enderwire](https://github.com/fizzystech/ft_enderwire/wiki/4.-FT-EMS-for-FT-Enderwire)
   - [5. Front Grill](https://github.com/fizzystech/ft_enderwire/wiki/5.-Front-Grill)
   - [6. Rear Grill](https://github.com/fizzystech/ft_enderwire/wiki/6.-Rear-Grill)
-
+  - [7. Electronics Mounting](https://github.com/fizzystech/ft_enderwire/wiki/7.-Electronics-Mounting)
 </details>
