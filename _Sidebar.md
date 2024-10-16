@@ -28,5 +28,7 @@
   - [7. Electronics Mounting](https://github.com/fizzystech/ft_enderwire/wiki/7.-Electronics-Mounting)
   - [8. Deck Panels](https://github.com/fizzystech/ft_enderwire/wiki/8.-Deck-Panels)
   - [9. Bed Carriage](https://github.com/fizzystech/ft_enderwire/wiki/9.-Bed-Carriage)
+  - [10. Gantry](https://github.com/fizzystech/ft_enderwire/wiki/10.-Gantry)
+
 
 </details>
