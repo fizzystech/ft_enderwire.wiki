@@ -27,4 +27,4 @@ Hope you like the upgrades and changes made to the Enderwire. The key highlights
   6. additional XZ mount brackets to secure the stepper motors
 
 
-Hope that you appreciate the amount of time and effort to come up with the FT version of the Enderwire. If you like our work and would like to contribute to fund filaments and other equipment required for prototyping, please do so at my paypal (https://paypal.me/fizzystech) or Ko-fi (https://ko-fi.com/fizzystech). Your support is greatly appreciated and will fund updates and new projects :)
+Hope that you appreciate the amount of time and effort to come up with the FT version of the Enderwire along with this wiki. If you like our work and would like to contribute to fund filaments and other equipment required for prototyping, please do so at my paypal (https://paypal.me/fizzystech) or Ko-fi (https://ko-fi.com/fizzystech). Your support is greatly appreciated and will fund updates and new projects :)
